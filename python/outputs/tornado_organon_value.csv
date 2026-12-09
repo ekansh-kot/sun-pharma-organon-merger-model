@@ -1,0 +1,5 @@
+lever,label,p10_input,p90_input,at_p10,at_p90,range
+org_delivery,Organon EBITDA vs plan,0.8690,1.0245,2.5443,10.0675,7.5232
+TGR,Terminal growth,-0.0180,-0.0020,7.1329,10.8929,3.7600
+WACC,WACC,0.1027,0.1083,9.6732,7.8027,1.8705
+CapexPct,Capex (% of revenue),0.0209,0.0311,9.5133,8.2659,1.2474

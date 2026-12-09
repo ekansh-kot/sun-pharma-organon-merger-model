@@ -1,0 +1,17 @@
+Input,Distribution,Unit,P10,P90,Why
+Organon EBITDA vs plan,"triangular(low 0.8, most likely 0.97, high 1.08)",x plan,0.8690,1.0245,"A. Skewed down. The plan needs adjusted EBITDA to rise from $1.91bn (CY2025, F) to $2.15bn (CY2029) on a mostly off-patent portfolio, so a miss is likelier than a beat. One multiplier applies to every year."
+Run-rate synergies,"triangular(low 0, most likely 150, high 300)",$ mn,67.0820,232.9180,A. Sun has not published a number. 0 to ~4.5% of Organon revenue.
+Integration costs,"triangular(low 100, most likely 150, high 300)",$ mn,131.6228,245.2277,A. One-off; skewed up because integrations usually cost more than planned.
+SOFR,"normal(mean 0.039, sd 0.006)",%,0.0313,0.0467,"Centre F (NewsBytes, Nov 2026: ~3.9%); spread A."
+Bridge / bond rate,"normal(mean 0.0575, sd 0.005)",%,0.0511,0.0639,A. Moves with SOFR (correlation 0.6 on the normal scale).
+Term-loan margin,uniform(0.009 to 0.015),%,0.0096,0.0144,A. Margin not disclosed.
+Rupee per dollar,"lognormal(median 92.9, sigma 6%)",₹/$,86.0244,100.3252,Centre F (early-Dec 2026 ~₹92.9/$); ±6% one-sigma A. A weaker rupee raises Organon's weight in ₹ EPS.
+Sun cash used,uniform(2000 to 2500),$ mn,2050.0000,2450.0000,Range F: Sun said it would use US$2.0–2.5bn of its own cash (reported by multibagg.ai); uniform shape A.
+Yield lost on that cash,uniform(0.055 to 0.075),%,0.0570,0.0730,A.
+Sun revenue growth (shift),"normal(mean 0, sd 0.02)",pp a year,-0.0256,0.0256,A. Shifts every Sun growth year up or down together.
+Sun EBITDA margin (shift),"normal(mean 0, sd 0.01)",pp,-0.0128,0.0128,A. Shifts every Sun margin year together.
+New intangibles (% of EV),uniform(0.3 to 0.5),%,0.3200,0.4800,"A. Drives PPA amortisation, so reported (not adjusted) EPS only."
+Intangibles life,uniform(10 to 15),years,10.5000,14.5000,A.
+WACC,uniform(0.102 to 0.109),%,0.1027,0.1083,"Range F (Morgan Stanley DCF, Organon DEFM14A p.59); uniform shape A."
+Terminal growth,uniform(-0.02 to 0),%,-0.0180,-0.0020,"Range F (Morgan Stanley, DEFM14A p.59); uniform shape A."
+Capex (% of revenue),"normal(mean 0.026, sd 0.004)",%,0.0209,0.0311,Centre D (CY2025 capex ÷ revenue); spread A.

@@ -1,0 +1,14 @@
+lever,label,p10_input,p90_input,at_p10,at_p90,range
+org_delivery,Organon EBITDA vs plan,0.8690,1.0245,0.2267,0.3747,0.1481
+IntangPct,New intangibles (% of EV),0.3200,0.4800,0.3880,0.3148,0.0732
+IntangLife,Intangibles life,10.5000,14.5000,0.3253,0.3830,0.0577
+FX,Rupee per dollar,86.0244,100.3252,0.3254,0.3795,0.0541
+BridgeRate,Bridge / bond rate,0.0511,0.0639,0.3680,0.3349,0.0331
+sun_margin_shift,Sun EBITDA margin (shift),-0.0128,0.0128,0.3686,0.3358,0.0328
+IntegCost,Integration costs,131.6228,245.2277,0.3566,0.3247,0.0318
+SOFR,SOFR,0.0313,0.0467,0.3658,0.3370,0.0287
+sun_growth_shift,Sun revenue growth (shift),-0.0256,0.0256,0.3658,0.3379,0.0279
+RunRateSyn,Run-rate synergies,67.0820,232.9180,0.3398,0.3630,0.0232
+CashYield,Yield lost on that cash,0.0570,0.0730,0.3598,0.3430,0.0168
+TLMargin,Term-loan margin,0.0096,0.0144,0.3550,0.3460,0.0090
+SunCashUsed,Sun cash used,2050.0000,2450.0000,0.3519,0.3510,0.0009
