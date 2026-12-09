@@ -2,7 +2,7 @@
 
 An Excel merger model of Sun Pharmaceutical Industries' all-cash acquisition of Organon & Co. The deal was announced on 27 April 2026 at US$14.00 per share, for an enterprise value of US$11.75bn. Closing is expected in early 2027.
 
-**File:** `Sun_Pharma_Organon_Merger_Model.xlsx`. It has no macros, no data tables and no circular references, so it recalculates in Excel, Excel Online and Google Sheets.
+**Files:** `Sun_Pharma_Organon_Merger_Model.xlsx` (the model) and [`python/`](python) (a 10,000-scenario Monte Carlo on it). The workbook has no macros, no data tables and no circular references, so it recalculates in Excel, Excel Online and Google Sheets.
 
 ## The question
 
@@ -26,6 +26,27 @@ Does buying Organon add to Sun Pharma's earnings per share? Can Sun carry the de
 
 **Reading it together:** for Sun, the deal is cheap. Organon is bought at about 6x EBITDA and funded with ~5–6% debt, so EPS rises sharply even without synergies. For Organon shareholders, $14 is a full price. It sits at the top of Morgan Stanley's DCF range and well above our own DCF. Sun is effectively paying away the value of its cheaper cost of capital.
 
+## Monte Carlo in Python: how sure can we be?
+
+The [`python/`](python) folder rebuilds this workbook in numpy, checks that it matches Excel to the sixth decimal, and then runs it **10,000 times** with the uncertain inputs drawn from ranges: Organon's delivery against plan, synergies, integration costs, SOFR and the bond rate, the rupee, the purchase price allocation, Sun's own growth, and the DCF inputs.
+
+| Question | Answer |
+|---|---|
+| Chance FY28 EPS is diluted | **0%**. Accretion is positive in every scenario and every year |
+| FY28 reported EPS accretion | Median **30%**, 90% range **18% to 42%**. 75% of scenarios come in below the 35% base case |
+| How much can Organon miss before FY28 EPS stops rising? | It can deliver as little as **63% of its plan EBITDA** (all else at base) |
+| What matters most? | Organon's delivery against plan, by far. Synergies barely move the answer |
+| Net debt / EBITDA | Median **2.05x** at close (above Sun's stated 2.3x in 1.8% of scenarios), **0.95x** by FY30 |
+| Chance Organon is worth $14 on its own | **0.5%**. Median DCF value $6.48 per share |
+
+![FY28 accretion distribution](python/outputs/1_fy28_accretion_distribution.png)
+
+![What moves FY28 accretion](python/outputs/3_tornado_fy28_accretion.png)
+
+![Organon value per share](python/outputs/5_organon_value_distribution.png)
+
+Full write-up, every range with its reason, and how to run it: [`python/README.md`](python/README.md) and the executed notebook [`python/sun_organon_monte_carlo.ipynb`](python/sun_organon_monte_carlo.ipynb).
+
 ## What's inside
 
 | Sheet | What it does |
@@ -40,6 +61,7 @@ Does buying Organon add to Sun Pharma's earnings per share? Can Sun carry the de
 | Sensitivity | Accretion vs synergies × bond rate; accretion vs Organon EBITDA delivery × synergies; leverage vs investments treated as cash |
 | Valuation | Our DCF of Organon on management cash flows, a WACC × growth grid, Morgan Stanley's ranges and a football-field chart |
 | Checks | Sources = uses, debt within the bridge, no negative cash or debt, FY weights, WACC > g |
+| `python/` | Monte Carlo: numpy rebuild of the model, reconciliation tests, 10,000-scenario simulation, charts and an executed notebook |
 
 ## Method in brief
 
